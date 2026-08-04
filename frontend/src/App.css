@@ -182,3 +182,40 @@
     border-right-color: var(--border);
   }
 }
+
+.package-page {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  text-align: left;
+}
+
+.package-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.employee-card,
+.camera-card {
+  padding: 24px;
+}
+
+@media (max-width: 899px) {
+  .package-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .package-page {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+@media (max-width: 599px) {
+  .employee-card,
+  .camera-card {
+    padding: 16px;
+  }
+}
+
