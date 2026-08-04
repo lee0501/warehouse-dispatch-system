@@ -1,0 +1,32 @@
+[
+  {
+    "employeeId": "E12345",
+    "employeeEngName": "Amy Chen",
+    "employeeChName": "陳小美",
+    "department": "資訊部"
+  },
+  {
+    "employeeId": "E12789",
+    "employeeEngName": "Annie Chen",
+    "employeeChName": "陳小明",
+    "department": "財務部"
+  },
+  {
+    "employeeId": "E13579",
+    "employeeEngName": "Leo Wang",
+    "employeeChName": "王小里",
+    "department": "倉儲部"
+  },
+  {
+    "employeeId": "E24680",
+    "employeeEngName": "David Lin",
+    "employeeChName": "林小達",
+    "department": "採購部"
+  },
+  {
+    "employeeId": "E24681",
+    "employeeEngName": "Ellis Lee",
+    "employeeChName": "李小易",
+    "department": "使用者部"
+  }
+]

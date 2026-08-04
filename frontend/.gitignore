@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+### markdown ###
+*AGENTS*
+*Warehouse_Dispatch_System*
+
